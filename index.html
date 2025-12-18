@@ -2,20 +2,30 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Weather App</title>
+    <title>Creative Weather App</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <div class="weather-container">
-        <h1>Weather App</h1>
+<div class="app">
+    <div class="weather-card">
+        <h2 class="title">Weather Today</h2>
 
-        <input type="text" id="city" placeholder="Enter city name">
-        <button onclick="getWeather()">Submit</button>
+        <!-- Display Today's Date -->
+        <p id="date" class="date"></p>
 
-        <div id="result" class="result"></div>
+        <input type="text" id="city" placeholder="Enter city">
+        <button onclick="getWeather()">Get Weather</button>
+        <button id="resetBtn" onclick="resetApp()">Back / Reset</button>
+
+        <!-- Loading message -->
+        <p id="loading" class="loading" style="display:none;">⏳ Loading...</p>
+
+        <!-- Weather result -->
+        <div id="result"></div>
     </div>
+</div>
 
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
