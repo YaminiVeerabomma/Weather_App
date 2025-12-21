@@ -1,98 +1,88 @@
+/* Full page background */
 body {
     margin: 0;
+    font-family: Arial, sans-serif;
     height: 100vh;
-    font-family: 'Segoe UI', sans-serif;
+    background: url("icons/background.jpg") no-repeat center/cover;
+}
+.date {
+    font-size: 14px;
+    color: #374151;
+    margin-bottom: 15px;
+}
+
+
+/* Center container */
+.app-container {
+    height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    transition: background 0.8s ease;
-    background-image: url('images/background.jpg'); /* your uploaded image */
-    background-size: cover;
-    background-position: center;
 }
 
-
-.weather-card {
-    /* background: #344b80;
-    color: white;
-    width: 300px;
-    padding: 25px;
+/* White card */
+.app-card {
+    width: 330px;
+    padding: 30px;
     border-radius: 25px;
+    background: rgba(255, 255, 255, 0.92);
     text-align: center;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.4); */
-    
-    background: rgba(15, 23, 42, 0.8); /* transparent for readability */
-    color: white;
-    width: 300px;
-    padding: 25px;
-    border-radius: 25px;
-    text-align: center;
-    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
-
-
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
 }
 
-.title {
-    margin-bottom: 10px;
-}
-
-.date {
-    font-size: 14px;
+/* Title */
+.app-card h1 {
     margin-bottom: 15px;
-    color: #a1a1aa;
 }
 
+/* Input */
 input {
-    width: 90%;
-    padding: 8px;
-    border-radius: 10px;
+    width: 100%;
+    padding: 12px;
+    border-radius: 20px;
     border: none;
-    margin-bottom: 10px;
+    background: #e5f0ff;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+/* Buttons */
+.btns {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 15px;
 }
 
 button {
-    width: 100%;
-    padding: 10px;
-    border-radius: 12px;
+    padding: 10px 22px;
+    border-radius: 20px;
     border: none;
-    background: #38bdf8;
-    color: black;
-    font-weight: bold;
     cursor: pointer;
-    margin-bottom: 10px;
+    background: #3b82f6;
+    color: white;
 }
 
-button#resetBtn {
-    background: #f87171;
+.reset-btn {
+    background: transparent;
+    border: 2px solid #3b82f6;
+    color: #3b82f6;
 }
 
-button:hover {
-    opacity: 0.9;
+/* Weather icon */
+#weatherIcon {
+    width: 120px;
+    height: 120px;
+    margin: 10px auto;
+    display: none;
 }
 
-.weather-info h1 {
-    font-size: 48px;
+/* Result text */
+#result h2 {
     margin: 10px 0;
 }
 
-.weather-info img {
-    width: 100px;
-}
-
-.stats {
-    display: flex;
-    justify-content: space-between;
-    margin-top: 15px;
-    font-size: 14px;
-}
-
-.loading {
-    font-size: 14px;
-    color: #facc15;
-    margin: 10px 0;
-}
-
-.error {
-    color: #f87171;
-    font-weight: bold;
+#result p {
+    margin: 6px 0;
+    font-size: 15px;
 }
